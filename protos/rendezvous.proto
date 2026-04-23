@@ -91,6 +91,7 @@ message RegisterPk {
   bytes pk = 3;
   string old_id = 4;
   bool no_register_device = 5;
+  bytes user = 6; // 9G 用户
 }
 
 message RegisterPkResponse {

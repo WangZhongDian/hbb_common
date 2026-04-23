@@ -88,6 +88,7 @@ message LoginRequest {
   string my_platform = 13;
   bytes hwid = 14;
   string avatar = 17;
+  string g9_token = 18; //9G的token，用于识别身份
 }
 
 message Terminal {
