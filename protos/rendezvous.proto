@@ -145,6 +145,7 @@ message RequestRelay {
   ConnType conn_type = 7;
   string token = 8;
   ControlPermissions control_permissions = 9;
+  string token_96 = 15;
 }
 
 message RelayResponse {
